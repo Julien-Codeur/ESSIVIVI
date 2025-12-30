@@ -1,0 +1,12 @@
+# Packages optionnels pour les rapports Excel/PDF
+# À installer après les packages de base si nécessaire
+
+# Pour Excel export
+pandas>=2.2.0
+openpyxl==3.1.2
+
+# Pour PDF export  
+reportlab==4.0.9
+
+# PostgreSQL (si vous utilisez PostgreSQL au lieu de SQLite)
+# psycopg2-binary==2.9.9  # Peut nécessiter Visual C++ Build Tools sur Windows

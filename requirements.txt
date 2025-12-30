@@ -1,0 +1,51 @@
+# Core Flask packages
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-JWT-Extended==4.6.0
+Flask-CORS==4.0.0
+Flask-Limiter==3.5.0
+Flask-Mail==0.9.1
+
+# Database drivers
+pymongo==4.6.1
+psycopg2-binary==2.9.9
+
+# Authentication & Security
+bcrypt==4.1.2
+pyotp==2.9.0
+qrcode[pil]==7.4.2
+email-validator==2.1.0
+
+# Utils
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+geopy==2.4.1
+
+# File handling & Cloud
+cloudinary==1.38.0
+Pillow==10.2.0
+
+# Task Queue (optional)
+celery==5.3.4
+redis==5.0.1
+
+# SMS
+twilio==8.11.1
+
+# API Documentation
+flasgger==0.9.7.1
+
+# Reporting (now included - Python 3.10.8 compatible)
+pandas==2.1.4
+openpyxl==3.1.2
+reportlab==4.0.9
+
+# Production server
+gunicorn==21.2.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Werkzeug (Flask dependency, ensure compatibility)
+Werkzeug==3.0.1
